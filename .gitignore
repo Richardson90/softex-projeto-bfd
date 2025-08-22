@@ -1,9 +1,18 @@
+<<<<<<< HEAD
+=======
+# Todos os arquivos e diretórios listados serão ignorados pelo Git.
+
+# Dependências
+node_modules/
+
+>>>>>>> 6abab4d (commit1)
 # Logs
 logs
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+<<<<<<< HEAD
 lerna-debug.log*
 
 # Diagnostic reports (https://nodejs.org/api/report.html)
@@ -137,3 +146,29 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+=======
+pnpm-debug.log*
+
+# Ambiente
+.env
+.env.local
+.env.*.local
+
+# Cache
+.cache/
+.tmp/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Build / Produção
+dist/
+build/
+out/
+
+# IDEs / Editores
+.vscode/
+.idea/
+*.swp
+>>>>>>> 6abab4d (commit1)
